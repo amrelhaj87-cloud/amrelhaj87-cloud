@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hi there, I'm Amro Elhaj 👋
-### Software Developer | AI & Automation Enthusiast | Startup Founder
+### Software Developer | AI & Automation Enthusiast | Startup Co-Founder
 
 [![Location](https://img.shields.io/badge/Location-Abu%20Dhabi%2C%20UAE-blue?style=flat-square&logo=google-maps)](https://www.google.com/maps/place/Abu+Dhabi)
 [![42 Abu Dhabi](https://img.shields.io/badge/Student-42%20Abu%20Dhabi-00babc?style=flat-square&logo=42&logoColor=white)](https://42abudhabi.ae/)
